@@ -53,5 +53,5 @@ Add your Gemini API key to `GOOGLE_API_KEY` in `.env`, then run:
 python main.py
 ```
 
-The model defaults to `gemini-4-neon`; change `GEMINI_MODEL` in `.env` to use
+The model defaults to `gemini-2.5-flash`; change `GEMINI_MODEL` in `.env` to use
 another model available through the Gemini API.
